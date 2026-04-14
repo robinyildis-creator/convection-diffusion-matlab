@@ -35,6 +35,7 @@ The project is divided into three parts:
 * `Task2.m` – Convection + Fourier interpolation
 * `Task3.m` – Diffusion: Fourier vs finite differences
 * `Task4.m` – Monte Carlo convection–diffusion
+*  `Figures.pdf.` – Plots and results from code
 
 
 ---
